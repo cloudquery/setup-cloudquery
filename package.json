@@ -52,7 +52,7 @@
     "eslint-plugin-n": "18.5.0",
     "eslint-plugin-prettier": "5.5.7",
     "husky": "^9.0.11",
-    "prettier": "3.9.10",
+    "prettier": "3.10.1",
     "typescript": "6.0.3"
   },
   "packageManager": "pnpm@12.15.0"
