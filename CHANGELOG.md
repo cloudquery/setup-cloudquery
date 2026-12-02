@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.0.6](https://github.com/cloudquery/setup-cloudquery/compare/v5.0.5...v5.0.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency @types/node to v26.6.6 ([#1081](https://github.com/cloudquery/setup-cloudquery/issues/1081)) ([2bd8469](https://github.com/cloudquery/setup-cloudquery/commit/2bd846952d81a10a797768570b79ef751d0faddc))
+* **deps:** Update dependency ora to v10 ([#1086](https://github.com/cloudquery/setup-cloudquery/issues/1086)) ([bfb838a](https://github.com/cloudquery/setup-cloudquery/commit/bfb838a6ade21c449712c97831a82c1c69cbf987))
+* **deps:** Update dependency prettier to v3.10.1 ([#1083](https://github.com/cloudquery/setup-cloudquery/issues/1083)) ([9678c36](https://github.com/cloudquery/setup-cloudquery/commit/9678c3644f39d8431b14c2934a9832a1cef4e781))
+* **deps:** Update dependency semver to v7.8.6 ([#1082](https://github.com/cloudquery/setup-cloudquery/issues/1082)) ([21380e4](https://github.com/cloudquery/setup-cloudquery/commit/21380e480d6663824636f6fd28ebe20a82925db4))
+* **deps:** Update eslint packages ([#1084](https://github.com/cloudquery/setup-cloudquery/issues/1084)) ([dfe0c69](https://github.com/cloudquery/setup-cloudquery/commit/dfe0c69ffcf12256c8ea2744d9423d3031fb771e))
+* **deps:** Update pnpm to v12.23.0 ([#1085](https://github.com/cloudquery/setup-cloudquery/issues/1085)) ([40b7dc2](https://github.com/cloudquery/setup-cloudquery/commit/40b7dc2ea8f3fc8369ddff2f8196328e1b292c22))
+
 ## [5.0.5](https://github.com/cloudquery/setup-cloudquery/compare/v5.0.4...v5.0.5) (2026-11-02)
 
 
