@@ -27,7 +27,7 @@ jobs:
             os: ubuntu-latest
           - label: "with-v-prefix"
             dbversion: "postgres:latest"
-            cloudquery-version: "v6.51.1"
+            cloudquery-version: "v6.52.0"
             os: ubuntu-latest
       fail-fast: false
     services:
