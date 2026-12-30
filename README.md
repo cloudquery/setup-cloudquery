@@ -38,7 +38,7 @@ jobs:
         name: Setup CloudQuery
         with:
           # Required. Must be a valid SemVer version
-          version: 'v6.52.1'
+          version: 'v6.52.2'
 
       - name: Sync with CloudQuery
         run: cloudquery sync [file or directories...] --log-console
