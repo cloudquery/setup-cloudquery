@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.0.7](https://github.com/cloudquery/setup-cloudquery/compare/v5.0.6...v5.0.7) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update commitlint monorepo to v21.3.0 ([#1108](https://github.com/cloudquery/setup-cloudquery/issues/1108)) ([18b2b62](https://github.com/cloudquery/setup-cloudquery/commit/18b2b623d770dda1bc4d17df143bd5cbffae40a5))
+* **deps:** Update dependency @types/node to v26.6.12 ([#1106](https://github.com/cloudquery/setup-cloudquery/issues/1106)) ([f623c65](https://github.com/cloudquery/setup-cloudquery/commit/f623c65ea63f817cc2e4d63bd98b446726764490))
+* **deps:** Update dependency prettier to v3.10.3 ([#1107](https://github.com/cloudquery/setup-cloudquery/issues/1107)) ([27ad442](https://github.com/cloudquery/setup-cloudquery/commit/27ad4426591a3075a5a59bbab6b81968936e3ebf))
+* **deps:** Update eslint packages ([#1109](https://github.com/cloudquery/setup-cloudquery/issues/1109)) ([e40c264](https://github.com/cloudquery/setup-cloudquery/commit/e40c26404e87bbcfca250c1babf6c8ca9488500b))
+* **deps:** Update pnpm to v12.30.1 ([#1110](https://github.com/cloudquery/setup-cloudquery/issues/1110)) ([e7c3ca4](https://github.com/cloudquery/setup-cloudquery/commit/e7c3ca4a9bcecc371724a4a8fa98331f3990424e))
+* **deps:** Update pnpm to v12.31.0 ([#1112](https://github.com/cloudquery/setup-cloudquery/issues/1112)) ([151ed1f](https://github.com/cloudquery/setup-cloudquery/commit/151ed1fd7e029f3fa5a0eeb215897158dd9b0814))
+
 ## [5.0.6](https://github.com/cloudquery/setup-cloudquery/compare/v5.0.5...v5.0.6) (2026-12-02)
 
 
