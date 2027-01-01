@@ -34,7 +34,7 @@ jobs:
           role-to-assume: <role-arn>
           aws-region: <region>
 
-      - uses: cloudquery/setup-cloudquery@4d3bade831a3e5ba5b849341290d363d98c1776c # v5.0.6 # x-release-please-version
+      - uses: cloudquery/setup-cloudquery@4d3bade831a3e5ba5b849341290d363d98c1776c # v5.0.7 # x-release-please-version
         name: Setup CloudQuery
         with:
           # Required. Must be a valid SemVer version
